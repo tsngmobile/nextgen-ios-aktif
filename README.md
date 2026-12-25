@@ -2,8 +2,6 @@
 
 AktifSDK'nın Swift Package Manager paketi. SDK, derlenmiş `AktifSDK.xcframework` olarak dağıtılır.
 
-> İlk sürüm henüz yayınlanmadı. Paket, ilk sürüm tag'i atıldıktan sonra kullanılabilir.
-
 ## Gereksinimler
 
 - iOS 15 ve üstü
@@ -49,4 +47,5 @@ import AktifSDK
 ## Sorun giderme
 
 - **İndirme 401 veriyor:** `~/.netrc` içindeki sunucu adını, kullanıcı adını ve şifreyi kontrol edin.
+- **İndirme 403 veriyor:** `~/.netrc` içindeki kullanıcının bu pakete erişimi yok. Dosyada aynı sunucu için başka bir kullanıcı kayıtlıysa onun yerine size bu paket için iletilen kullanıcıyı yazın.
 - **Checksum uyuşmuyor:** Xcode'da **File → Packages → Reset Package Caches** çalıştırın.
